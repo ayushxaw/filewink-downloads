@@ -5,12 +5,12 @@ Codename: ubuntu
 Architectures: amd64
 Components: main
 Description: Filewink for Ubuntu 24.04 and 26.04 amd64 (beta)
-Date: Fri, 23 Oct 2026 10:03:10 GMT
+Date: Wed, 02 Dec 2026 21:56:30 GMT
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
 SHA256:
- bc6f020de194d64c30d72ac0ce5a31aaba38111e9394f17b78741e72086f5e3d 2345 main/binary-amd64/Packages
- 3b7193d9f7949f57e030af3a79f66f7d9694486c6fb4415aacfee4bd67bf2312 1178 main/binary-amd64/Packages.gz
+ 8b79b23c72e961bd86262c04a0c3c3af0457397a79e8d2df6a33de6f91817d27 3987 main/binary-amd64/Packages
+ 55f1a0194ae706b64fdee91a0e614d6058b9c21f3a7793997ae276c0146e565e 1322 main/binary-amd64/Packages.gz
 SHA512:
- bd86c7b565904d450a46032a932cbda29da82c043e2315bc2a5bcff1162b82c3c359b98ce7cd696dea7b45143387b51541f31d8e1801779d5ae5ae3211cefd5a 2345 main/binary-amd64/Packages
- 20f963fba8d248947e98c55f0ba914e9643c27b41a1623170b4b2db49d687e3b191d24ead258cce0f7a56c5cdfb26bb1f9083963179a72e904eeab6ca2d4880f 1178 main/binary-amd64/Packages.gz
+ a1be725db95bfbcc1f512edbe6ab44b90439e303c3d42717e4c089bcde46d4cc9aae6bb212544f96701aede94220189e2d12bb913b7564b55f0a62634e9609c6 3987 main/binary-amd64/Packages
+ 55afcbc8b910378c4ce744c51e28c056a0d70c35a2f40204bdbfd6ccc9d504c041a458996889e7eaf3e4a21b0d946594e6d3d0fd2b997d1556c28d48143ed970 1322 main/binary-amd64/Packages.gz

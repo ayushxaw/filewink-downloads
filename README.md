@@ -2,10 +2,10 @@
 
 Small file actions, with a full editor when you need it.
 
-Convert photos, edit PDF pages, trim and join videos, and read text from images.
+Convert photos, edit PDF pages, trim video and audio, and read text from images.
 File processing stays on your computer. No account, uploads or ads.
 
-**[Download the Ubuntu beta](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.4-beta.1/filewink-0.5.4-beta1-ubuntu-amd64.deb)** · [Release notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.4-beta.1)
+**[Download the Ubuntu beta](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.7-beta.1/filewink-0.5.7-beta1-ubuntu-amd64.deb)** · [Release notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.7-beta.1)
 
 The Ubuntu beta is packaged as a .deb for 64-bit Intel and AMD computers.
 The release notes list supported Ubuntu versions and known issues.
@@ -42,7 +42,7 @@ sudo apt purge filewink-archive-keyring
 You can also download the app `.deb`, open a terminal in its folder, and run:
 
 ```bash
-sudo apt install ./filewink-0.5.4-beta1-ubuntu-amd64.deb
+sudo apt install ./filewink-0.5.7-beta1-ubuntu-amd64.deb
 ```
 
 Apt installs the required Ubuntu libraries and conversion tools. LibreOffice
@@ -63,6 +63,7 @@ can use Open With; the hold gesture is specific to GNOME Files.
 - PDFs: merge, split, reorder, remove and rotate pages; compress, password
   protect, extract pictures, and export text, documents or page images.
 - Videos: trim the beginning, end or middle; join kept clips; compress and export.
+- Audio: preview, trim, add fades, adjust volume, compress, join or convert tracks, and edit MP3 tags.
 - Text: offline OCR with a review step before copying or saving the result.
 
 PDF-to-document conversion can change layout. PDF-to-PowerPoint creates image
@@ -85,13 +86,14 @@ Quit Filewink first. Your originals, generated files and settings are kept.
 
 ## Windows
 
-The Filewink 0.5.4 preview supports Windows 11 x64. Run the installer and
+The Windows preview supports Windows 11 x64. Run the installer and
 enable Explorer gestures if you want Shift + hold and Shift + Space.
-[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.5-windows-preview.1/Filewink-0.5.5-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.5-windows-preview.1)
+[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.7-windows-preview.1/Filewink-0.5.7-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.7-windows-preview.1)
 
 For an update, close Filewink, download the new installer and run it over the
-existing installation. Check the website for the latest version. Windows may
-show a SmartScreen warning because the preview is unsigned. [Download page](https://filewink.me/#windows-title)
+existing installation. Windows may show a SmartScreen warning because the
+preview is unsigned. The installation guide shows how to verify the setup file
+with its SHA-256 checksum. [Windows install guide](https://filewink.me/#windows-install)
 
 Filewink can use installed desktop Word, PowerPoint or Excel for supported PDF
 conversions. That route is still being tested on Windows 11. LibreOffice is
