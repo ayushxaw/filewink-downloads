@@ -36,6 +36,25 @@ Description: Local file tools with a small action wheel
  Includes its Python/Qt runtime; Ubuntu supplies system conversion tools.
  Ubuntu 24.04 and 26.04 on 64-bit Intel/AMD computers.
 
+Package: filewink
+Version: 0.5.9~beta1
+Architecture: amd64
+Maintainer: Ayush Awasthi <226886740+ayushxaw@users.noreply.github.com>
+Installed-Size: 340081
+Depends: ffmpeg, ghostscript, gir1.2-gtk-4.0, libatk1.0-0t64, libbrotli1, libbz2-1.0, libc6 (>= 2.39), libcairo-gobject2, libcairo2, libdbus-1-3, libdrm2, libegl1, libexpat1, libffi8, libfontconfig1, libfreetype6, libgcc-s1, libgdk-pixbuf-2.0-0, libgl1, libglib2.0-0t64, libgssapi-krb5-2, libgtk-3-0t64, libharfbuzz0b, liblzma5, libpango-1.0-0, libpangocairo-1.0-0, libpulse0, libssl3t64, libstdc++6, libwayland-client0, libwayland-cursor0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb-cursor0, libxcb-glx0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0, libxcb-sync1, libxcb-util1, libxcb-xfixes0, libxcb-xkb1, libxcb1, libxext6, libxkbcommon-x11-0, libxkbcommon0, libxrandr2, libzstd1, pipewire, poppler-utils, python3, python3-nautilus, tesseract-ocr, tesseract-ocr-eng, tesseract-ocr-osd, zlib1g
+Recommends: libreoffice-writer, libreoffice-impress, libreoffice-calc
+Filename: pool/main/f/filewink/filewink-0.5.9-beta1-ubuntu-amd64.deb
+Size: 68497216
+MD5sum: bd46c6175df8208b58f9511e32e37e9d
+SHA1: 8588428cc8348fc7a7b61d0945be241ec8f520cd
+SHA256: 981a8cf5208c229b5a305f0abccb57ec75afed096cc5ee89955cd0864ccc0768
+Section: utils
+Priority: optional
+Description: Local file tools with a small action wheel
+ Edit and convert PDFs, photos, videos and documents on your computer.
+ Includes its Python/Qt runtime; Ubuntu supplies system conversion tools.
+ Ubuntu 24.04 and 26.04 on 64-bit Intel/AMD computers.
+
 Package: filewink-archive-keyring
 Version: 2026.10.23.1
 Architecture: all

@@ -22,6 +22,14 @@
       "source_url": "https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.7-beta.1/filewink-0.5.7-beta1-ubuntu-amd64.deb"
     },
     {
+      "name": "filewink",
+      "version": "0.5.9~beta1",
+      "filename": "pool/main/f/filewink/filewink-0.5.9-beta1-ubuntu-amd64.deb",
+      "sha256": "981a8cf5208c229b5a305f0abccb57ec75afed096cc5ee89955cd0864ccc0768",
+      "size": 68497216,
+      "source_url": "https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.9-beta.1/filewink-0.5.9-beta1-ubuntu-amd64.deb"
+    },
+    {
       "name": "filewink-archive-keyring",
       "version": "2026.10.23.1",
       "filename": "pool/main/f/filewink-archive-keyring/filewink-archive-keyring_2026.10.23.1_all.deb",

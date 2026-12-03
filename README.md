@@ -5,7 +5,7 @@ Small file actions, with a full editor when you need it.
 Convert photos, edit PDF pages, trim video and audio, and read text from images.
 File processing stays on your computer. No account, uploads or ads.
 
-**[Download the Ubuntu beta](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.7-beta.1/filewink-0.5.7-beta1-ubuntu-amd64.deb)** · [Release notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.7-beta.1)
+**[Download the Ubuntu beta](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.9-beta.1/filewink-0.5.9-beta1-ubuntu-amd64.deb)** · [Release notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.9-beta.1)
 
 The Ubuntu beta is packaged as a .deb for 64-bit Intel and AMD computers.
 The release notes list supported Ubuntu versions and known issues.
@@ -42,7 +42,7 @@ sudo apt purge filewink-archive-keyring
 You can also download the app `.deb`, open a terminal in its folder, and run:
 
 ```bash
-sudo apt install ./filewink-0.5.7-beta1-ubuntu-amd64.deb
+sudo apt install ./filewink-0.5.9-beta1-ubuntu-amd64.deb
 ```
 
 Apt installs the required Ubuntu libraries and conversion tools. LibreOffice
@@ -50,7 +50,7 @@ components install with normal apt recommendations. Internet is needed for
 missing packages. You do not need to install Python packages or clone a repo.
 
 Open Filewink from Applications, or choose **Open With → Filewink** on a file.
-The small wheel opens quick actions; **Open full app** opens the larger editors.
+The small wheel opens quick actions. **Open full app** opens the larger editors. After exporting, use **Save to…** to put a copy in a folder you choose.
 
 For **Shift+hold** and **Shift+Space** in GNOME Files, choose **Enable Files
 gestures** in Filewink settings, then close and reopen Files. The right-click
@@ -88,7 +88,7 @@ Quit Filewink first. Your originals, generated files and settings are kept.
 
 The Windows preview supports Windows 11 x64. Run the installer and
 enable Explorer gestures if you want Shift + hold and Shift + Space.
-[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.7-windows-preview.1/Filewink-0.5.7-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.7-windows-preview.1)
+[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.9-windows-preview.1/Filewink-0.5.9-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.9-windows-preview.1)
 
 For an update, close Filewink, download the new installer and run it over the
 existing installation. Windows may show a SmartScreen warning because the
