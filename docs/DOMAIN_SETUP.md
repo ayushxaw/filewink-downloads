@@ -4,7 +4,7 @@ The download website is published from `site/` in this repository. The same
 deployment includes the signed feed under `apt/`. Installers remain in public
 GitHub Releases; the application source repository stays private.
 
-## Current setup, checked 26 November 2026
+## Current setup, checked 15 December 2026
 
 `filewink.me` already serves the downloads site over HTTPS. The custom domain
 and **Enforce HTTPS** are set in this repository’s Pages settings. The four

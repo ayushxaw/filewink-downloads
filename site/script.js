@@ -15,7 +15,7 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
         throw new Error("Clipboard unavailable");
       await navigator.clipboard.writeText(source.textContent.trim());
       button.textContent = "Copied!";
-      status.textContent = "Installation commands copied to your clipboard.";
+      status.textContent = "Copied to your clipboard.";
       resetTimer = window.setTimeout(() => {
         button.textContent = originalLabel;
       }, 2200);
@@ -28,7 +28,7 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
         selection.addRange(range);
       }
       status.textContent =
-        "Commands selected. Use your computer’s copy shortcut to copy them.";
+        "Text selected. Use your computer’s copy shortcut to copy it.";
       button.textContent = "Text selected";
       resetTimer = window.setTimeout(() => {
         button.textContent = originalLabel;

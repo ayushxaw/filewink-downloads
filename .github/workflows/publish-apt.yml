@@ -35,6 +35,8 @@ jobs:
         run: python3 tools/assemble_apt.py --output _site --website site --fingerprint B63801ACA2BA93F0A7450BACB04130F8E6E8A88F
       - name: Check homepage links and download boundaries
         run: python3 tools/check_download_site.py --site _site
+      - name: Match download links and checksums to the public installers
+        run: python3 -m tools.check_release_links --site _site
       - name: Exercise APT and reject altered metadata
         run: python3 tools/check_apt_client.py --site _site
       - uses: actions/configure-pages@v5
@@ -42,7 +44,7 @@ jobs:
         with:
           path: _site
   deploy:
-    name: Deploy homepage and unchanged signed feed
+    name: Deploy homepage and signed feed
     needs: build
     runs-on: ubuntu-24.04
     outputs:
@@ -122,9 +124,9 @@ jobs:
       - name: Download the published setup package
         run: |
           python3 - <<'PY'
-          import hashlib, json, pathlib, subprocess
-          manifest = json.loads(pathlib.Path('apt/manifest.json').read_text())
-          package = next(p for p in manifest['packages'] if p['name'] == 'filewink-archive-keyring')
+          import hashlib, pathlib, subprocess
+          from tools.check_apt_client import latest_package
+          package = latest_package(pathlib.Path('.'), 'filewink-archive-keyring')
           path = pathlib.Path(package['filename']).name
           url = 'https://ayushxaw.github.io/filewink-downloads/apt/' + package['filename']
           subprocess.run(['curl', '--fail', '--location', '--proto', '=https', '--proto-redir', '=https', '--retry', '5', '--output', path, url], check=True)

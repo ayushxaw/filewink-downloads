@@ -145,11 +145,11 @@ def apt_environment(directory, site, uri):
     return environment
 
 
-def expected_app(site):
+def latest_package(site, package="filewink"):
     manifest = json.loads((site / "apt/manifest.json").read_text())
-    candidates = [item for item in manifest["packages"] if item["name"] == "filewink"]
+    candidates = [item for item in manifest["packages"] if item["name"] == package]
     if not candidates:
-        raise ValueError("The assembled manifest contains no Filewink package.")
+        raise ValueError(f"The assembled manifest contains no {package} package.")
     latest = candidates[0]
     for candidate in candidates[1:]:
         comparison = run(
@@ -260,7 +260,7 @@ def check(site):
         if shutil.which(executable) is None:
             raise RuntimeError("Install the required command: " + executable)
     site = Path(site).resolve()
-    expected = expected_app(site)
+    expected = latest_package(site)
     if not (site / "apt/filewink.asc").is_file():
         raise ValueError("The assembled site is missing its public signing key.")
     with tempfile.TemporaryDirectory(prefix="filewink-apt-client-") as name:

@@ -5,33 +5,41 @@ Small file actions, with a full editor when you need it.
 Convert photos, edit PDF pages, trim video and audio, and read text from images.
 File processing stays on your computer. No account, uploads or ads.
 
-**[Download the Ubuntu beta](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.9-beta.1/filewink-0.5.9-beta1-ubuntu-amd64.deb)** · [Release notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.9-beta.1)
+## Get Filewink 0.5.10
 
-The Ubuntu beta is packaged as a .deb for 64-bit Intel and AMD computers.
-The release notes list supported Ubuntu versions and known issues.
+| System | Download | Help |
+| --- | --- | --- |
+| Windows 11 x64 | [Installer (.exe)](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.10-windows-preview.1/Filewink-0.5.10-Setup-x64.exe) | [Preview notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.10-windows-preview.1) |
+| Ubuntu amd64 | [Package (.deb)](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.10-beta.1/filewink-0.5.10-beta1-ubuntu-amd64.deb) | [Beta notes and checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.10-beta.1) |
+
+[Installation and updates](https://filewink.me/#download) · [Report a problem](https://github.com/ayushxaw/filewink-downloads/issues)
+
+After exporting from the wheel, choose **Show folder** to find your file,
+**Copy path** to paste its location or **Save to…** to put a copy somewhere else.
+This update also fixes a crash when clearing the file list during a long press.
 
 ![Filewink action wheel](images/action-wheel.png)
 
 ## Install with APT
 
-Download the [APT setup package](https://github.com/ayushxaw/filewink-downloads/releases/download/apt-setup-1/filewink-archive-keyring_2026.10.23.1_all.deb),
-open a terminal in its folder, and run:
+Download the [APT setup package](https://github.com/ayushxaw/filewink-downloads/releases/download/apt-setup-2/filewink-archive-keyring_2026.12.15.1_all.deb),
+open a terminal in its folder and run these commands.
 
 ```bash
-sudo apt install ./filewink-archive-keyring_2026.10.23.1_all.deb
+sudo apt install ./filewink-archive-keyring_2026.12.15.1_all.deb
 sudo apt update
 sudo apt install filewink
 ```
 
 The small setup package adds a public signing key and a source scoped to
 Filewink. Future published versions arrive through normal APT upgrades.
-[Repository details](https://ayushxaw.github.io/filewink-downloads/apt/) ·
-[Setup checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/apt-setup-1)
+[Repository details](https://filewink.me/apt/) ·
+[Setup checksums](https://github.com/ayushxaw/filewink-downloads/releases/tag/apt-setup-2)
 
-Installation, upgrade selection, packaged output checks and removal passed
-through the live HTTPS feed. [Public Ubuntu verification](https://github.com/ayushxaw/filewink-downloads/actions/runs/45669143933)
+Each release checks installation, upgrade selection, packaged output and removal.
+[View the latest deployment checks](https://github.com/ayushxaw/filewink-downloads/actions/workflows/publish-apt.yml)
 
-To disable this update source while keeping the app:
+Run this command to keep Filewink and turn off its APT updates.
 
 ```bash
 sudo apt purge filewink-archive-keyring
@@ -39,10 +47,10 @@ sudo apt purge filewink-archive-keyring
 
 ### Direct install
 
-You can also download the app `.deb`, open a terminal in its folder, and run:
+For a direct install, download the app `.deb` and run this command in its folder.
 
 ```bash
-sudo apt install ./filewink-0.5.9-beta1-ubuntu-amd64.deb
+sudo apt install ./filewink-0.5.10-beta1-ubuntu-amd64.deb
 ```
 
 Apt installs the required Ubuntu libraries and conversion tools. LibreOffice
@@ -72,9 +80,9 @@ editing and a multitrack video timeline are not included.
 
 ![Filewink photo editor](images/photo-editor.png)
 
-## Remove
+## Remove on Ubuntu
 
-If you enabled user gestures, remove them before removing the app:
+If you enabled user gestures, remove them before uninstalling the app.
 
 ```bash
 filewink-integrate --uninstall
@@ -88,7 +96,7 @@ Quit Filewink first. Your originals, generated files and settings are kept.
 
 The Windows preview supports Windows 11 x64. Run the installer and
 enable Explorer gestures if you want Shift + hold and Shift + Space.
-[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.9-windows-preview.1/Filewink-0.5.9-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.9-windows-preview.1)
+[Download the Windows installer](https://github.com/ayushxaw/filewink-downloads/releases/download/v0.5.10-windows-preview.1/Filewink-0.5.10-Setup-x64.exe) · [Setup help, checksums and dependency sources](https://github.com/ayushxaw/filewink-downloads/releases/tag/v0.5.10-windows-preview.1)
 
 For an update, close Filewink, download the new installer and run it over the
 existing installation. Windows may show a SmartScreen warning because the
@@ -98,6 +106,8 @@ with its SHA-256 checksum. [Windows install guide](https://filewink.me/#windows-
 Filewink can use installed desktop Word, PowerPoint or Excel for supported PDF
 conversions. That route is still being tested on Windows 11. LibreOffice is
 available separately for users without the matching Microsoft app. [Optional LibreOffice download](https://www.libreoffice.org/download/)
+
+To uninstall, quit Filewink and choose **Settings → Apps → Installed apps → Filewink → Uninstall**.
 
 ## About this repository
 

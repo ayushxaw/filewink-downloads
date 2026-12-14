@@ -435,7 +435,7 @@ h1 em {
   color: #667759;
 }
 .tools-note {
-  font-size: 11px;
+  font-size: .875rem;
   color: #626d5d;
   line-height: 1.8;
   border-top: 1px solid #cbd3c1;
@@ -488,7 +488,7 @@ h1 em {
   stroke: none;
 }
 .badge {
-  font-size: 10px;
+  font-size: .75rem;
   letter-spacing: 0.2px;
   border: 1px solid #8da17e;
   border-radius: 30px;
@@ -505,13 +505,13 @@ h1 em {
   letter-spacing: -1px;
 }
 .platform-detail {
-  font-size: 12px;
+  font-size: .875rem;
   color: #d2dbc8;
   margin-top: 11px;
 }
 .platform-description {
-  font-size: 13px;
-  line-height: 1.9;
+  font-size: .9375rem;
+  line-height: 1.65;
   color: #e0e6da;
   margin-block: 23px 27px;
   max-width: 390px;
@@ -522,6 +522,7 @@ h1 em {
   font-size: 0.9em;
 }
 .button-light {
+  margin-top: auto;
   background: #f4f3ed;
   color: var(--forest-deep);
   justify-content: space-between;
@@ -532,7 +533,7 @@ h1 em {
   background: #e4e9d8;
 }
 .download-meta {
-  font-size: 10px;
+  font-size: .8125rem;
   color: #d2dbc8;
   margin-top: 12px;
 }
@@ -546,7 +547,7 @@ h1 em {
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
-  font-size: 11px;
+  font-size: .875rem;
   justify-content: space-between;
 }
 .download-secondary a {
@@ -570,12 +571,18 @@ h1 em {
 .windows-setup h3 {
   font-size: 1.35rem;
 }
-.windows-setup pre {
-  overflow-x: auto;
-  padding: 12px 16px;
-  margin-top: 16px;
-  border-radius: var(--radius);
-  background: var(--forest-deep);
+.windows-setup .terminal {
+  max-width: 74ch;
+  margin-block: 16px;
+  border-color: #6f8273;
+}
+.download-section :focus-visible,
+.terminal :focus-visible {
+  outline-color: #f6c586;
+}
+.windows-setup kbd {
+  color: var(--ink);
+  background: var(--paper);
 }
 .windows-setup details {
   margin-top: 16px;
@@ -674,13 +681,13 @@ h1 em {
   margin-block: 6px 10px;
 }
 .install-steps p {
-  font-size: 12px;
+  font-size: .9375rem;
   line-height: 1.8;
   color: var(--muted);
   max-width: 340px;
 }
 .install-steps .text-link {
-  font-size: 12px;
+  font-size: .875rem;
   margin-top: 12px;
 }
 .terminal {
@@ -692,12 +699,13 @@ h1 em {
 }
 .terminal-bar {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   align-items: center;
   justify-content: space-between;
   padding: 13px 17px;
   border-bottom: 1px solid #4d5e4e;
-  font-size: 9px;
+  font-size: .8125rem;
   color: #d0dbca;
   line-height: 1.5;
 }
@@ -710,9 +718,10 @@ h1 em {
   margin-right: 6px;
 }
 .copy-button {
+  min-height: 36px;
   border: 1px solid #7d9079;
   border-radius: 4px;
-  font-size: 9px;
+  font-size: .8125rem;
   background: transparent;
   color: #f2f4e7;
   padding: 5px 8px;
@@ -732,15 +741,44 @@ pre {
 pre code {
   font-family:
     ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-  font-size: 11px;
+  font-size: .875rem;
   line-height: 2;
   display: block;
   padding: 24px 19px;
   white-space: pre;
   overflow-wrap: normal;
 }
+.terminal-group {
+  min-width: 0;
+}
+.terminal pre {
+  background: transparent;
+  border: 0;
+}
+.terminal pre code,
+.install-detail pre code,
+.faq-list pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.terminal .digest {
+  border-top: 1px solid #4d5e4e;
+  color: #d0dbca;
+  font-size: .8125rem;
+  padding: 14px 18px;
+  margin: 0;
+}
+.terminal .digest code {
+  display: block;
+  color: var(--white);
+  overflow-wrap: anywhere;
+  user-select: all;
+  margin-top: 4px;
+  font-size: .875rem;
+}
 .terminal-note {
-  font-size: 10px;
+  font-size: .875rem;
   color: var(--muted);
   line-height: 1.9;
   margin: 13px 0 20px;
@@ -772,7 +810,7 @@ details[open] > summary::after {
   content: "−";
 }
 .install-detail summary {
-  font-size: 12px;
+  font-size: .9375rem;
   font-weight: 600;
   padding-block: 15px;
 }
@@ -780,15 +818,15 @@ details[open] > summary::after {
   padding-bottom: 18px;
 }
 .install-detail p {
-  font-size: 11px;
+  font-size: .875rem;
   color: var(--muted);
   line-height: 1.8;
   margin-bottom: 12px;
 }
-.install-detail p:last-child {
+.install-detail > div > p:last-child {
   margin-block: 12px 0;
 }
-.install-detail pre,
+.install-detail > div > pre,
 .faq-list pre {
   background: #e9ece3;
   border: 1px solid #d5dccb;
@@ -796,7 +834,7 @@ details[open] > summary::after {
 }
 .install-detail pre code,
 .faq-list pre code {
-  font-size: 10px;
+  font-size: .8125rem;
   padding: 13px;
   line-height: 1.8;
 }
@@ -821,7 +859,7 @@ details[open] > summary::after {
   margin-bottom: 9px;
 }
 .gesture-note p {
-  font-size: 11px;
+  font-size: .875rem;
   line-height: 1.9;
   color: #5a6755;
   max-width: 860px;
@@ -847,7 +885,7 @@ kbd {
   gap: 110px;
 }
 .faq-intro {
-  font-size: 12px;
+  font-size: .875rem;
   color: var(--muted);
   margin-top: 24px;
   line-height: 1.9;
@@ -862,7 +900,7 @@ kbd {
   border-top: 1px solid var(--line);
 }
 .faq-list summary {
-  font-size: 13px;
+  font-size: 1rem;
   font-weight: 550;
   padding-block: 21px;
   line-height: 1.6;
@@ -871,7 +909,7 @@ kbd {
   padding-bottom: 22px;
 }
 .faq-list p {
-  font-size: 12px;
+  font-size: .9375rem;
   color: var(--muted);
   line-height: 1.85;
 }
@@ -925,14 +963,14 @@ kbd {
   letter-spacing: -1px;
 }
 .site-footer p {
-  font-size: 10px;
+  font-size: .8125rem;
   color: var(--muted);
   margin-right: auto;
 }
 .site-footer > div {
   display: flex;
   gap: 23px;
-  font-size: 10px;
+  font-size: .875rem;
   color: var(--muted);
 }
 .site-footer > div a {
@@ -1062,10 +1100,6 @@ kbd {
   }
   .terminal-bar {
     padding-inline: 12px;
-    font-size: 8px;
-  }
-  .copy-button {
-    font-size: 8px;
   }
   .support-section h2 {
     font-size: 32px;
@@ -1201,21 +1235,15 @@ kbd {
     padding: 24px 22px;
   }
   .badge {
-    font-size: 8px;
     padding-inline: 8px;
   }
-  .platform-detail {
-    font-size: 11px;
-  }
   .platform-description {
-    font-size: 12px;
     min-height: 114px;
   }
   .download-option h3 {
     font-size: 29px;
   }
   .download-secondary {
-    font-size: 10px;
     gap: 12px;
   }
   .install-layout {
@@ -1228,24 +1256,13 @@ kbd {
   .install-steps h3 {
     font-size: 14px;
   }
-  .install-steps p {
-    font-size: 11px;
-  }
   .terminal-bar {
     align-items: flex-start;
     flex-direction: column;
     gap: 8px;
-    font-size: 9px;
-  }
-  .copy-button {
-    font-size: 9px;
   }
   .terminal pre code {
-    font-size: 10px;
     padding-inline: 13px;
-  }
-  .terminal-note {
-    font-size: 10px;
   }
   .gesture-note {
     padding: 24px;
@@ -1254,9 +1271,6 @@ kbd {
   .faq-layout {
     gap: 35px;
     grid-template-columns: 0.7fr 1.1fr;
-  }
-  .faq-list summary {
-    font-size: 12px;
   }
   .support-section {
     gap: 32px;
@@ -1273,11 +1287,7 @@ kbd {
     flex-wrap: wrap;
     gap: 19px;
   }
-  .site-footer p {
-    font-size: 9px;
-  }
   .site-footer > div {
-    font-size: 9px;
     gap: 15px;
   }
 }
@@ -1421,7 +1431,6 @@ kbd {
     font-size: 10px;
   }
   .tools-note {
-    font-size: 10px;
     margin-top: 14px;
     padding-top: 19px;
   }
@@ -1441,25 +1450,12 @@ kbd {
   .download-topline {
     margin-bottom: 21px;
   }
-  .badge {
-    font-size: 9px;
-  }
   .download-option h3 {
     font-size: 31px;
   }
-  .platform-detail {
-    font-size: 12px;
-  }
   .platform-description {
-    font-size: 12px;
     min-height: 0;
     margin-block: 20px 25px;
-  }
-  .download-secondary {
-    font-size: 11px;
-  }
-  .download-meta {
-    font-size: 10px;
   }
   .platform-footnote {
     font-size: 10px;
@@ -1477,26 +1473,19 @@ kbd {
     font-size: 15px;
   }
   .install-steps p {
-    font-size: 12px;
     max-width: none;
   }
   .terminal-bar {
     flex-direction: row;
     align-items: center;
-    font-size: 8px;
     padding: 13px 10px;
     gap: 10px;
   }
   .copy-button {
-    font-size: 8px;
     padding: 5px 6px;
   }
   .terminal pre code {
-    font-size: 10px;
     padding: 20px 13px;
-  }
-  .install-detail summary {
-    font-size: 12px;
   }
   .gesture-note {
     margin-top: 30px;
@@ -1510,23 +1499,15 @@ kbd {
   .gesture-note h3 {
     font-size: 13px;
   }
-  .gesture-note p {
-    font-size: 11px;
-  }
   .faq-layout {
     grid-template-columns: 1fr;
     gap: 28px;
   }
   .faq-intro {
-    font-size: 12px;
     margin-top: 18px;
   }
   .faq-list summary {
-    font-size: 13px;
     padding-block: 20px;
-  }
-  .faq-list p {
-    font-size: 12px;
   }
   .support-section {
     align-items: flex-start;
@@ -1557,19 +1538,9 @@ kbd {
     width: 28px;
     height: 28px;
   }
-  .site-footer p {
-    font-size: 9px;
-  }
   .site-footer > div {
     width: 100%;
     gap: 24px;
-    font-size: 10px;
-  }
-  .faq-list pre code {
-    font-size: 9px;
-  }
-  .terminal-note {
-    font-size: 10px;
   }
 }
 @media (max-width: 360px) {
@@ -1595,12 +1566,6 @@ kbd {
   }
   .hero h1 {
     font-size: 52px;
-  }
-  .terminal-bar > span {
-    font-size: 7px;
-  }
-  .badge {
-    font-size: 8px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
